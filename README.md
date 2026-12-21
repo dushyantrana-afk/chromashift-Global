@@ -63,6 +63,3 @@ A Manifest V3 browser extension (Chrome / Edge / Brave) that dynamically re-them
 
 No build step is required — this is plain HTML/CSS/JS loaded directly by the browser. After making changes, go to `chrome://extensions` and click the reload icon on the ChromaShift card to pick them up.
 
-## License
-
-Add your preferred license here (e.g. MIT) before publishing.
